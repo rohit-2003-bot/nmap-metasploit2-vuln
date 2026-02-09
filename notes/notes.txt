@@ -1,0 +1,25 @@
+Title: Outdated VSFTPD FTP Service Vulnerability
+
+Target: FTP Service
+Tool Used: Metasploit Framework
+
+Vulnerability:
+The FTP service was running an outdated and vulnerable version of VSFTPD, which is susceptible to a known backdoor vulnerability.
+
+Exploitation:
+The vulnerability was exploited using the Metasploit Framework module:
+exploit/unix/ftp/vsftpd_234_backdoor
+
+Result:
+A shell was successfully obtained on the target system, confirming successful exploitation of the vulnerability.
+
+Impact:
+An attacker can gain unauthorized access to the system, potentially leading to data compromise, privilege escalation, or further exploitation of internal services.
+
+Mitigation:
+
+Disable the FTP service if it is not required
+
+Upgrade the FTP service to the latest secure version
+
+Regularly update and patch all network services
