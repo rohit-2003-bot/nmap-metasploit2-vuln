@@ -1,0 +1,5 @@
+# Nmap 7.95 scan initiated Tue Feb 10 14:11:08 2026 as: /usr/lib/nmap/nmap --privileged -sn -oN scan/host_up.txt 192.168.58.131
+Nmap scan report for raj (192.168.58.131)
+Host is up (0.00031s latency).
+MAC Address: 00:0C:29:66:64:69 (VMware)
+# Nmap done at Tue Feb 10 14:11:08 2026 -- 1 IP address (1 host up) scanned in 0.09 seconds
